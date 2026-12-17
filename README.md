@@ -2,28 +2,37 @@
 
 Dashboard em Power BI sobre como os filmes nacionais se comportam em cartaz, comparados aos estrangeiros.
 
-## Prévia
+**Pergunta:** o cinema nacional se sustenta em cartaz tanto quanto o estrangeiro? Onde ele vai bem e onde fica para trás?
+**Para quem:** produtoras, distribuidoras e qualquer pessoa que acompanhe o mercado audiovisual brasileiro.
+
+**[Ver o dashboard completo em PDF](dashboard_cinema_brasileiro.pdf)** (6 páginas, sem interatividade)
 
 ![Visão geral](imagens/pagina-1.png)
+
+## O que descobri
+
+- **Público:** em 2025, os filmes nacionais somaram 11,3 milhões de espectadores, 9,96% do público total.
+- **Fôlego em cartaz:** entre os filmes de faixa grande, a mediana da queda semanal de público é de cerca de 55% para os nacionais e 64% para os estrangeiros. O resultado se mantém ao mudar o critério de corrida (14, 28 ou 56 dias).
+- **Estados:** por habitante, DF e RJ ficam à frente de SP em todos os anos de 2017 a 2025.
+- **Animações:** são 25 animações entre 1.660 filmes nacionais lançados, e três títulos concentram 77,6% do público das animações.
+
+O projeto descreve o que aconteceu e mede a incerteza; não afirma causas.
+
+## Prévia das páginas
+
 ![Primeira semana e vida útil](imagens/pagina-2.png)
 ![Tempo em cartaz](imagens/pagina-3.png)
 ![Estados](imagens/pagina-4.png)
 ![Animações](imagens/pagina-5.png)
 ![Métodos e limites](imagens/pagina-6.png)
 
-## Em 4 frases
+## Como foi feito
 
-1. Usei os relatórios diários de bilheteria da ANCINE (664 arquivos semanais, cerca de 38,7 milhões de linhas, de 01/01/2017 a 04/11/2026), organizados num banco DuckDB.
-2. Transformei as linhas em filmes, "corridas" em cartaz e faixas de tamanho, e comparei nacionais e estrangeiros com intervalos de confiança de 95%.
-3. O dashboard tem 6 páginas: Visão geral, Primeira semana e vida útil, Tempo em cartaz, Estados, Animações, Métodos e limites.
-4. O projeto descreve o que aconteceu e mede a incerteza; não afirma causas.
+- **Dados:** relatórios diários de bilheteria da ANCINE, 664 arquivos semanais, cerca de 38,7 milhões de linhas, de 01/01/2017 a 04/11/2026, organizados num banco DuckDB.
+- **Tratamento:** as linhas viraram filmes, "corridas" em cartaz (cada período contínuo de exibição) e faixas de tamanho. Nacionais e estrangeiros foram comparados com intervalos de confiança de 95%.
+- **Dashboard:** 6 páginas no Power BI: Visão geral, Primeira semana e vida útil, Tempo em cartaz, Estados, Animações, Métodos e limites.
 
-## O que o dashboard mostra (exemplos)
-
-- Em 2025, os filmes nacionais tiveram 11,3 milhões de espectadores, 9,96% do público total.
-- Entre os filmes de faixa grande, a mediana da queda semanal de público é de cerca de 55% para os nacionais e 64% para os estrangeiros, e esse resultado se mantém com limites de corrida de 14, 28 ou 56 dias.
-- Por habitante, DF e RJ ficam à frente de SP em todos os anos de 2017 a 2025.
-- São 25 animações entre 1.660 filmes nacionais lançados; três títulos concentram 77,6% do público das animações.
+<!-- Quando subir a pasta sql/ com as consultas, adicionar aqui: "Código: consultas SQL em sql/" -->
 
 ## 5 decisões de método
 
