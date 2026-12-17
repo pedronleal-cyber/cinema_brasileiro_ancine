@@ -32,7 +32,7 @@ O projeto descreve o que aconteceu e mede a incerteza; não afirma causas.
 - **Tratamento:** as linhas viraram filmes, "corridas" em cartaz (cada período contínuo de exibição) e faixas de tamanho. Nacionais e estrangeiros foram comparados com intervalos de confiança de 95%.
 - **Dashboard:** 6 páginas no Power BI: Visão geral, Primeira semana e vida útil, Tempo em cartaz, Estados, Animações, Métodos e limites.
 
-<!-- Quando subir a pasta sql/ com as consultas, adicionar aqui: "Código: consultas SQL em sql/" -->
+**Código:** tratamento e análise em Python e DuckDB (SQL dentro dos scripts), na pasta [`scripts/`](scripts/), com a ordem de execução explicada. As regras e decisões do projeto estão em [`docs/`](docs/).
 
 ## 5 decisões de método
 
@@ -54,6 +54,8 @@ Também: intervalos de 95% por bootstrap (10.000 reamostragens); animação = g�
 
 - `bilheteria_cinema_brasileiro.pbix`: o dashboard (abre no Power BI Desktop).
 - `imagens/`: as 6 páginas em PNG.
+- `scripts/`: o código em Python e DuckDB (os dados brutos não estão no repositório).
+- `docs/`: perguntas, decisões de método e versão congelada.
 - `dashboard_cinema_brasileiro.pdf`: as 6 páginas, sem interatividade (filtros no estado padrão: limite de 28 dias; ano 2025).
 
 ## Fonte dos dados
